@@ -1,0 +1,45 @@
+.game-list-container {
+  background-color: transparent;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.game-list-header {
+  background-color: transparent;
+  padding: 12px 4px 10px;
+  border-bottom: none;
+}
+
+.game-list-header h2 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #fff;
+}
+
+.game-list-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.show-more-btn {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+  padding: 8px;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  width: max-content;
+  margin: 12px auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  transition: all 0.2s;
+}
+
+.show-more-btn:hover {
+  background-color: #333a4a;
+  border-color: #4a5468;
+}

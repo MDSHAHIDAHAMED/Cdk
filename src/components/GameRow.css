@@ -1,0 +1,90 @@
+.game-row {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 8px 12px;
+  transition: background-color 0.2s, transform 0.2s;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+
+.game-row:hover {
+  background-color: var(--bg-hover);
+  transform: translateX(4px);
+}
+
+.game-row:last-child {
+  border-bottom: none;
+}
+
+.game-image {
+  width: 72px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.game-details {
+  justify-content: center;
+  min-width: 0;
+}
+
+.game-title {
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}
+
+.game-store {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.game-date {
+  font-size: 0.68rem;
+  color: var(--accent-light-blue);
+  margin-top: 2px;
+}
+
+.game-price {
+  background-color: var(--price-bg);
+  color: var(--price-text);
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 6px 10px;
+  border-radius: var(--radius-xs);
+  min-width: 68px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.game-info {
+  min-width: 0;
+  flex: 1;
+}
+
+@media (max-width: 560px) {
+  .game-row {
+    padding: 8px 10px;
+  }
+
+  .game-image {
+    width: 60px;
+    height: 34px;
+  }
+
+  .game-title {
+    max-width: none;
+  }
+
+  .game-price {
+    min-width: 58px;
+    padding: 5px 8px;
+    font-size: 0.72rem;
+  }
+}

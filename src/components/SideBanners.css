@@ -1,0 +1,258 @@
+.side-banner {
+  width: 140px;
+  background-color: var(--bg-primary);
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+
+.side-banner-left {
+  border-left: none;
+}
+
+.side-banner-right {
+  border-right: none;
+}
+
+.banner-sticky-content {
+  position: sticky;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Game Boost */
+.game-boost {
+  background: linear-gradient(135deg, #1b85e0, #0056b3);
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  margin-bottom: 20px;
+  width: 90%;
+  box-shadow: var(--shadow-sm);
+}
+
+.crown-icon {
+  font-size: 0.9rem;
+}
+
+.boost-text {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #fff;
+}
+
+/* Summer Sale */
+.summer-sale {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.summer-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 1.1rem;
+  color: #00d4ff;
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+.sale-title {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: #f9d105;
+  text-shadow: 0 0 10px rgba(249, 209, 5, 0.4);
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+.sale-illustration {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.ice-block {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+.ice-emoji {
+  font-size: 1.5rem;
+}
+
+.sweat-emoji {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  font-size: 1.1rem;
+}
+
+/* Gift Cards Container */
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.gift-card-wrapper {
+  width: 85%;
+  perspective: 600px;
+}
+
+.gift-card {
+  width: 100%;
+  height: 60px;
+  border-radius: var(--radius-sm);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.gift-card:hover {
+  transform: rotateY(-10deg) translateZ(5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+.steam-card {
+  background: linear-gradient(135deg, #102a43, #243e56, #091c2c);
+  border-left: 3px solid #00c0ff;
+}
+
+.roblox-card {
+  background: linear-gradient(135deg, #323f4b, #1f2933);
+  border-left: 3px solid #f23a3a;
+}
+
+.xbox-card {
+  background: linear-gradient(135deg, #0e6217, #1b3a1e);
+  border-left: 3px solid #107c10;
+}
+
+.card-brand {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.05em;
+}
+
+.card-sub {
+  font-size: 0.45rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.card-logo {
+  align-self: flex-end;
+  font-size: 0.75rem;
+}
+
+.steam-card-wrapper-1 {
+  transform: rotate(-12deg);
+}
+
+.steam-card-wrapper-2 {
+  transform: rotate(8deg);
+}
+
+.roblox-card-wrapper {
+  transform: rotate(-8deg);
+}
+
+.xbox-card-wrapper {
+  transform: rotate(10deg);
+}
+
+/* Promo Text Section */
+.promo-text-section {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.promo-extra {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.05em;
+}
+
+.promo-percent {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #f9d105;
+  line-height: 1;
+}
+
+.promo-category {
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.promo-usecode {
+  font-size: 0.55rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+
+/* Coupon Button */
+.coupon-code-btn {
+  background-color: #f9d105;
+  color: #000;
+  font-weight: 900;
+  font-size: 0.95rem;
+  padding: 6px 20px;
+  border-radius: 50px;
+  box-shadow: 0 0 15px rgba(249, 209, 5, 0.3);
+  transition: transform 0.2s, background-color 0.2s;
+  letter-spacing: 0.05em;
+}
+
+.coupon-code-btn:hover {
+  background-color: #ffde37;
+  transform: scale(1.08);
+}
+
+.coupon-code-btn:active {
+  transform: scale(0.95);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(0.98);
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite ease-in-out;
+}

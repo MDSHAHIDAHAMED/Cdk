@@ -1,0 +1,312 @@
+.simple-page {
+  width: 100%;
+  padding-bottom: 24px;
+}
+
+.catalog-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.catalog-breadcrumb a:hover {
+  color: var(--accent-blue);
+}
+
+.catalog-header {
+  margin-bottom: 18px;
+}
+
+.catalog-header h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.catalog-header p {
+  max-width: 720px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.deal-grid,
+.store-grid,
+.voucher-grid,
+.news-page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.deal-card,
+.store-card,
+.voucher-card,
+.news-page-card,
+.calendar-row,
+.reward-step {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.deal-card {
+  overflow: hidden;
+}
+
+.deal-card img,
+.news-page-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.deal-card-body {
+  padding: 12px;
+}
+
+.deal-tag {
+  display: inline-block;
+  background: #1d2a44;
+  color: var(--accent-blue);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.deal-card h3,
+.store-card h3,
+.voucher-card h3,
+.news-page-card h3,
+.calendar-info h3,
+.reward-step h3 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.deal-card p,
+.store-card p,
+.voucher-card p,
+.reward-step p {
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.deal-card button,
+.store-card button,
+.voucher-card button,
+.calendar-row button,
+.reward-cta button {
+  margin-top: 10px;
+  background: var(--accent-blue);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 8px 12px;
+  border-radius: var(--radius-xs);
+}
+
+.calendar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calendar-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 90px auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 14px;
+}
+
+.calendar-date {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+}
+
+.calendar-info span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.calendar-price {
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.store-card,
+.voucher-card {
+  padding: 14px;
+}
+
+.store-card-top,
+.voucher-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.store-badge {
+  background: #123524;
+  color: #34d399;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.store-score {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.store-score strong {
+  font-size: 1.2rem;
+  color: var(--accent-yellow);
+}
+
+.store-score span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.voucher-code {
+  display: inline-block;
+  background: #101828;
+  border: 1px dashed var(--accent-blue);
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+}
+
+.voucher-store {
+  color: var(--accent-blue) !important;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.voucher-footer {
+  margin-top: 12px;
+}
+
+.voucher-footer span {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.news-page-card {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  overflow: hidden;
+}
+
+.news-page-card img {
+  height: 100%;
+  min-height: 110px;
+}
+
+.news-page-card > div {
+  padding: 12px;
+}
+
+.news-page-meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.reward-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.reward-step {
+  padding: 16px;
+  text-align: center;
+}
+
+.reward-step-num {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+}
+
+.reward-cta {
+  text-align: center;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 24px;
+}
+
+.reward-cta p {
+  margin-top: 10px;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 900px) {
+  .deal-grid,
+  .store-grid,
+  .voucher-grid,
+  .news-page-grid,
+  .reward-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-row {
+    grid-template-columns: 1fr;
+  }
+
+  .news-page-card {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-header h1 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .catalog-header h1 {
+    font-size: 1.15rem;
+  }
+
+  .reward-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .deal-card img,
+  .news-page-card img {
+    height: 140px;
+  }
+}

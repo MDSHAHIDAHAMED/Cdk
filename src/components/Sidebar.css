@@ -1,0 +1,369 @@
+.sidebar {
+  width: 100%;
+}
+
+.sidebar-banner-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.2s;
+}
+
+.sidebar-banner-card:hover {
+  border-color: #3b465c;
+}
+
+/* Free Games Banner */
+.free-games-banner {
+  height: 110px;
+  cursor: pointer;
+}
+
+.banner-bg-graphics {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.free-games-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.4);
+  transition: transform 0.3s;
+}
+
+.free-games-banner:hover .free-games-img {
+  transform: scale(1.03);
+}
+
+.play-button-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #0b0c0f;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s, background-color 0.2s;
+  padding-left: 2px; /* Center-align the play arrow */
+}
+
+.free-games-banner:hover .play-button-overlay {
+  transform: translate(-50%, -50%) scale(1.1);
+  background-color: #fff;
+}
+
+.free-games-content {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 10px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.free-tag {
+  color: #f9d105;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+.free-sub {
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+/* Giveaway Banner */
+.giveaway-banner {
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #13161d, #1c2230);
+  height: 64px;
+}
+
+.trophy-container {
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(249, 209, 5, 0.15);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-xs);
+  border: 1px solid rgba(249, 209, 5, 0.3);
+}
+
+.giveaway-label {
+  color: #f9d105;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+}
+
+.giveaway-title {
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.72rem;
+  line-height: 1.1;
+}
+
+.giveaway-sub {
+  color: #8c9bb4;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+.start-now-btn {
+  background-color: #f9d105;
+  color: #000;
+  font-weight: 800;
+  font-size: 0.68rem;
+  padding: 6px 12px;
+  border-radius: var(--radius-xs);
+  letter-spacing: 0.05em;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.start-now-btn:hover {
+  background-color: #ffde37;
+  transform: scale(1.05);
+}
+
+/* Rewards Banner */
+.rewards-banner {
+  padding: 10px 14px;
+  background: linear-gradient(135deg, #13161d, #1b202c);
+  cursor: pointer;
+}
+
+.rewards-title {
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+
+.rewards-chevron {
+  color: #64748b;
+  font-size: 0.7rem;
+}
+
+.rewards-visual {
+  margin-top: 10px;
+}
+
+.voucher-ticket {
+  background-color: var(--accent-blue);
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 900;
+  font-size: 0.7rem;
+  width: 44px;
+  height: 26px;
+  border-radius: var(--radius-xs);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 122, 254, 0.3);
+  transform: rotate(-10deg);
+  border: 1px dashed rgba(255, 255, 255, 0.4);
+}
+
+.t-gpu {
+  background-color: #10b981;
+  transform: rotate(8deg);
+  box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+}
+
+.wheel-spin {
+  font-size: 1.4rem;
+  animation: spin 8s infinite linear;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Top 50 Leaderboard */
+.top-50-container {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xs);
+}
+
+.top-50-header {
+  background-color: #101216;
+  border-bottom: 1px solid var(--border-color);
+  height: 38px;
+}
+
+.top-50-header h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  color: #a8b2c1;
+  font-weight: 800;
+}
+
+/* Console tab bar */
+.console-filter-tabs {
+  height: 38px;
+  border-bottom: 1px solid var(--border-color);
+  background-color: #13161d;
+}
+
+.console-tab {
+  flex: 1;
+  height: 100%;
+  color: #64748b;
+  border-right: 1px solid var(--border-color);
+  transition: background-color 0.2s, color 0.2s;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
+
+.console-tab:last-child {
+  border-right: none;
+}
+
+.console-tab:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+  color: #fff;
+}
+
+.active-console {
+  background-color: var(--accent-blue) !important;
+  color: #fff !important;
+}
+
+/* Popular / Coming Soon Sub-tabs */
+.status-tabs {
+  height: 34px;
+  border-bottom: 1px solid var(--border-color);
+  background-color: #101216;
+}
+
+.status-tab {
+  flex: 1;
+  height: 100%;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 0.05em;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.status-tab:hover {
+  color: #fff;
+}
+
+.active-status {
+  background-color: #13161d;
+  color: #fff !important;
+  border-bottom: 2px solid var(--accent-blue);
+}
+
+/* Leaderboard List */
+.sidebar-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-color);
+  height: 52px;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.sidebar-item:hover {
+  background-color: var(--bg-hover);
+}
+
+.sidebar-item:last-child {
+  border-bottom: none;
+}
+
+.sidebar-rank {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 0.75rem;
+  color: #64748b;
+  width: 20px;
+}
+
+.sidebar-image {
+  width: 52px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-color);
+}
+
+.sidebar-details {
+  max-width: 130px;
+}
+
+.sidebar-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-store {
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+}
+
+/* Price Box on Right */
+.sidebar-price-box {
+  background-color: var(--accent-blue);
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radius-xs);
+  min-width: 60px;
+}
+
+.sidebar-price {
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
+
+@media (max-width: 560px) {
+  .giveaway-banner {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sidebar-details {
+    max-width: none;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .sidebar-item {
+    height: auto;
+    min-height: 52px;
+  }
+}
